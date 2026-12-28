@@ -1,5 +1,7 @@
 # Synthetic Users
 
+**Current research · 28 December 2026:** [evidence guide](docs/current-research/README.md), [measurements](docs/current-research/METRICS.json) and [pinned sources](docs/current-research/SOURCES.json). Scripted users, real AI contexts, native effects and operational recovery have distinct evidence.
+
 Blind packet testing, smoke tests, and synthetic users and testers.
 
 **Mitchell D. McPhetridge**
@@ -28,7 +30,7 @@ serve as a synthetic tester, and an operator can run the same packet by hand.
 Record which kind ran. Dependent handoff sessions form one chain and should be
 reported with that dependency visible. [B-Tests protocol][protocol]
 
-## Recorded examples
+## Historical recorded examples at their original pins
 
 | Run | Recorded result |
 |---|---|
@@ -45,7 +47,7 @@ keys make these development runs replayable. Use an evaluator-held key with a
 new batch for a fresh test. A historical-accuracy claim needs independently
 selected originals and human scoring. [Frozen d100 run and paper][paper]
 
-## Run the mixed-dump tests
+## Reproduce the historical mixed-dump tests
 
 Clone B-Tests and Combined MPLPB side by side. The example pins the B-Tests
 release with the documented harness and the exact target used for the

@@ -1,5 +1,9 @@
 # Test method
 
+Last reviewed: 2026-12-28.
+
+[Current studies, outcomes and open contrasts](current-research/README.md). The old runner links below retain their named historical pins.
+
 ## Prepare the same task for each target
 
 1. Define the claim under test and the smallest observation that could
@@ -50,6 +54,8 @@ available readback. Keep unsupported extractions or unavailable effects
 explicit in the result. [Native adapter boundary and paired probes][native]
 
 ## Interpret the evidence
+
+Attach every status to its named run, condition and source pin. An unrun frozen pilot does not erase earlier live Cast use; zero model calls inside a native runner do not imply that the outer AI execution/review relay never occurred. Keep MPLPB continuity separate from the allocation of review turns. A previously exposed packet is a development replay, even when its native worker is technically isolated.
 
 - **PASS** means the named case met the recorded criterion. **FAIL** means
   the observed outcome violated that criterion.
