@@ -1,5 +1,9 @@
 # How I automate and test MPLPB
 
+Last reviewed: 2026-12-28.
+
+[Current evidence and qualification limits](current-research/README.md). Current automation links below are pinned to the merged research source. The installed-workspace anecdote and its dated report remain historical evidence.
+
 **Mitchell D. McPhetridge**
 
 I start with a named commit, a fixture that can fail, and a place to keep the
@@ -22,6 +26,16 @@ example for that part of the job.
 
 [Archive-first workflow][zip] · [Deployment workflow][pages] · [Committed handoff][handoff] · [Combined test index][index]
 
+## Inspect current retained evidence without rerunning a study
+
+```sh
+git -C ../combined checkout --detach f6a9946460ac1b2e4e0a2c90971614032c8b439c
+cd ../combined
+python evaluation/dpercent-revisit-01/VERIFY_EVIDENCE.py handoff/dpercent-revisit-01.zip
+```
+
+The verifier checks the outer ZIP, CRC, member manifest and nested file identities. It does not issue model calls, rerun the native cases, establish semantic correctness or turn the component packet into a full source release. The repository checkout supplies the verifier/receipt; the component ZIP is not a standalone native installation. [Use a qualified compact native delivery](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f6a9946460ac1b2e4e0a2c90971614032c8b439c/docs/INSTALLATION.md) when the research tree is unnecessary.
+
 ## Run the archive checks locally
 
 Use a clean Combined checkout at the commit you mean to test. The
@@ -41,7 +55,7 @@ bash examples/mplpb-verify.sh ../combined /tmp/mplpb-evidence/full full
 ```
 
 The full mode runs from the ZIP and includes the public evidence controls.
-Use a Linux or macOS environment with Python 3.12 and Git. The helper uses
+Use Python 3.12, Git and Node.js 24 for the current full-check path. The isolated D% worker additionally requires Linux and bubblewrap; do not infer a macOS or iPad qualification for that worker from a Python-only example. The helper uses
 `sha256sum`, which ships on Linux and is available through GNU coreutils on
 macOS. The full suite needs localhost sockets for HTTP fixtures.
 The upstream [reproduction runner][reproduce] defines the exact checks.
@@ -182,12 +196,12 @@ jobs:
   have independent reviewers score exact citations and justified outcomes.
   [Blind handoff method][blind]
 
-[zip]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bbf6690d69b32d16969cc10e5ce9d380427ead40/.github/workflows/zip-release-validation.yml
-[pages]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bbf6690d69b32d16969cc10e5ce9d380427ead40/.github/workflows/pages.yml
-[handoff]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bbf6690d69b32d16969cc10e5ce9d380427ead40/.github/workflows/handoff.yml
-[index]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bbf6690d69b32d16969cc10e5ce9d380427ead40/docs/RESULTS_AND_TESTS.md
-[reproduce]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bbf6690d69b32d16969cc10e5ce9d380427ead40/tools/reproduce_boundaries.py
-[wheel]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bbf6690d69b32d16969cc10e5ce9d380427ead40/tools/check_candidate_workspace_install.py
+[zip]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f6a9946460ac1b2e4e0a2c90971614032c8b439c/.github/workflows/zip-release-validation.yml
+[pages]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f6a9946460ac1b2e4e0a2c90971614032c8b439c/.github/workflows/pages.yml
+[handoff]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f6a9946460ac1b2e4e0a2c90971614032c8b439c/.github/workflows/handoff.yml
+[index]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f6a9946460ac1b2e4e0a2c90971614032c8b439c/docs/RESULTS_AND_TESTS.md
+[reproduce]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f6a9946460ac1b2e4e0a2c90971614032c8b439c/tools/reproduce_boundaries.py
+[wheel]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f6a9946460ac1b2e4e0a2c90971614032c8b439c/tools/check_candidate_workspace_install.py
 [report]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bbf6690d69b32d16969cc10e5ce9d380427ead40/evaluation/candidate-review-workspace/2026-11-18-runtime/REPORT.md
 [native]: https://github.com/mitchell-d00/B-Tests/blob/d3abacedd57a324cbfa366a9592461420480d55c/docs/MPLPB_NATIVE_COMPARISON.md
 [mirror]: https://github.com/mitchell-d00/-The-Local-Mirror-MPLPB-as-a-Self-Contained-Offline-Site
@@ -200,4 +214,4 @@ jobs:
 [advanced]: https://github.com/mitchell-d00/Advanced-MPLPB-Provenance-Gated-Refusal-Ledger
 [btests]: https://github.com/mitchell-d00/B-Tests/blob/d3abacedd57a324cbfa366a9592461420480d55c/evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/RESULTS.md
 [blind]: https://github.com/mitchell-d00/B-Tests/blob/d3abacedd57a324cbfa366a9592461420480d55c/docs/BLIND_HANDOFF_EXPERIMENT.md
-[browser]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bbf6690d69b32d16969cc10e5ce9d380427ead40/tools/browser_release_smoke.py
+[browser]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f6a9946460ac1b2e4e0a2c90971614032c8b439c/tools/browser_release_smoke.py

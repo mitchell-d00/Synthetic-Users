@@ -1,0 +1,16 @@
+{
+  "repository": "Synthetic-Users",
+  "base_commit": "c337112e54a45c9a427797b6e848affc98b0682f",
+  "files": {
+    "README.md": "900e420153fd712dac46c0cb3366e27e83e9371c217b653babb4b76af07bf299",
+    "docs/AUTOMATION.md": "77f4fa473caf18c37cef7c9dc906dde9899aa7f87b491c02a8f1a1f7728c2f0e",
+    "docs/MPLPB_AUTOMATION.md": "49757c73fa8e3a15ff6aba8b8c49f2c38a23d46d542faa86a24d128169e6a921",
+    "docs/TEST_METHOD.md": "04570e5884ff2ea3b3912f0ce1d93fc6009da22133d69270f763f7e3419beb7a",
+    "docs/current-research/METRICS.json": "e275f8f9c0d407857edc82ccb4b970b38434446f8ef84b64c547a9fe54131f6d",
+    "docs/current-research/README.md": "88a0fddfa92c95e13a76b9486d80720f6532ca037606fb5e408fa370b51b285b",
+    "docs/current-research/SOURCES.json": "4fba5b03f736781b44e7abd33a0d26c7bac0c8115f3c8c5cf6dd60a7b75303ef",
+    "handoff/current-research-20261228.zip": "23b3ac8d10c567d87e4b15246ae05009ae6dd7ca73e324ebc35823323c8e090b",
+    "docs/current-research/PACKET_RECEIPT.json": "a11a5fa94764ed5b0ece5217aeedbca7bf36ed53858114c593d3cef0a64c1757"
+  },
+  "scope": "Exact public documentation payload. Prior frozen records and participant entry preserved; required software replays do not create new AI participants."
+}

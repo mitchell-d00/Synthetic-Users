@@ -1,0 +1,10 @@
+{
+  "path": "handoff/current-research-20261228.zip",
+  "sha256": "23b3ac8d10c567d87e4b15246ae05009ae6dd7ca73e324ebc35823323c8e090b",
+  "bytes": 24592,
+  "member_hashes": 9,
+  "repository": "Synthetic-Users",
+  "base_commit": "c337112e54a45c9a427797b6e848affc98b0682f",
+  "prepared_utc": "2026-12-28T14:50:37.117371+00:00",
+  "scope": "Documentation and recorded source identities only, not a native source/release archive or a new trial."
+}

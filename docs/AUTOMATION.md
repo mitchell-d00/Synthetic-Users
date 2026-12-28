@@ -1,5 +1,9 @@
 # Automation and project inventory
 
+Last reviewed: 2026-12-28.
+
+[Current research crosswalk](current-research/README.md) separates retained results from the existence of a workflow. Current implementation links use merged pins; historical result/run links keep their original revisions.
+
 The source links identify where checks are implemented. For an observed pass
 or failure, use the linked result, release report, or exact GitHub Actions run.
 
@@ -30,6 +34,12 @@ deployment smoke][m-pages-run] give distinct GitHub receipts. The [B-Tests
 PR52 report][b-results] contains a separately executed native replay and the
 mixed-dump and d100 evidence.
 
+## Current publication and linked modules
+
+The [28 December native replay](https://raw.githubusercontent.com/mitchell-d00/B-Tests/e2a134ba9a3fa650d0ed50495f3a621c6ca566a7/evaluation/dpercent-revisit-01/REPORT.md) and [separate versioned retention policy](https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/f6a9946460ac1b2e4e0a2c90971614032c8b439c/tools/bunyip_legacy_assessment.py) are already implemented evidence. Their known-case results do not fill a blind trial or prove an assisted workflow. The [current Cast record](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/9338b7d0b44807047ab99f214a1380412cd061fb/docs/testing/README.md) preserves actual turns, prior repairs and the remaining matched-comparison questions. [Nabu guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/observations/2026-12-28-native-growth/).
+
+[Scatter sandbox](https://github.com/mitchell-d00/scatter-sandbox-and-test-harness) exercises simulated repositories and mixed effects; it is not a live credentialed multi-repository deployment. Its scope differs from the separate portable runtime and pinned-engine residual experiment below.
+
 ## Related repositories
 
 | Project | Testing work |
@@ -43,16 +53,16 @@ mixed-dump and d100 evidence.
 | [Scope-Scan][scan] and [Scope Run Time][scope] | Scanner and constraint-pruning suites with pinned or declared examples and repeatable commands. |
 | [Local Mirror][mirror], [Smart Local][smart], [Networked MPLPB][network], [Swarm MPLPB][swarm], and [MPLPB Image][image] | Component checks for local page validation, bounded routing, federation, concurrent use, and provenance for image artifacts. The bundled versions and fresh execution counts are identified in the [component evidence][parts]. |
 
-[b-ci]: https://github.com/mitchell-d00/B-Tests/blob/d3abacedd57a324cbfa366a9592461420480d55c/.github/workflows/tests.yml
+[b-ci]: https://github.com/mitchell-d00/B-Tests/blob/e2a134ba9a3fa650d0ed50495f3a621c6ca566a7/.github/workflows/tests.yml
 [b-blind]: https://github.com/mitchell-d00/B-Tests/blob/d3abacedd57a324cbfa366a9592461420480d55c/research_lab/blind_handoff.py
 [b-native]: https://github.com/mitchell-d00/B-Tests/blob/d3abacedd57a324cbfa366a9592461420480d55c/docs/MPLPB_NATIVE_COMPARISON.md
 [b-results]: https://github.com/mitchell-d00/B-Tests/blob/d3abacedd57a324cbfa366a9592461420480d55c/evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/RESULTS.md
-[m-pr]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bbf6690d69b32d16969cc10e5ce9d380427ead40/.github/workflows/pr-validation.yml
-[m-zip]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bbf6690d69b32d16969cc10e5ce9d380427ead40/.github/workflows/zip-release-validation.yml
-[m-pages]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bbf6690d69b32d16969cc10e5ce9d380427ead40/.github/workflows/pages.yml
-[m-study]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bbf6690d69b32d16969cc10e5ce9d380427ead40/.github/workflows/study-sandbox.yml
-[m-handoff]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bbf6690d69b32d16969cc10e5ce9d380427ead40/.github/workflows/handoff.yml
-[m-results]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bbf6690d69b32d16969cc10e5ce9d380427ead40/docs/RESULTS_AND_TESTS.md
+[m-pr]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f6a9946460ac1b2e4e0a2c90971614032c8b439c/.github/workflows/pr-validation.yml
+[m-zip]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f6a9946460ac1b2e4e0a2c90971614032c8b439c/.github/workflows/zip-release-validation.yml
+[m-pages]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f6a9946460ac1b2e4e0a2c90971614032c8b439c/.github/workflows/pages.yml
+[m-study]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f6a9946460ac1b2e4e0a2c90971614032c8b439c/.github/workflows/study-sandbox.yml
+[m-handoff]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f6a9946460ac1b2e4e0a2c90971614032c8b439c/.github/workflows/handoff.yml
+[m-results]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f6a9946460ac1b2e4e0a2c90971614032c8b439c/docs/RESULTS_AND_TESTS.md
 [m-zip-run]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/44342897295
 [m-pages-run]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/44346501284
 [per]: https://github.com/mitchell-d00/portable-evidence-runtime
